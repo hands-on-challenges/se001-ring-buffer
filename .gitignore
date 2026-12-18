@@ -1,0 +1,33 @@
+# Artefatos de build e compilação (C)
+build/
+*.o
+*.obj
+*.out
+*.exe
+*.d
+core
+core.*
+
+# Testes, profiling e cobertura (Go)
+*.test
+*.prof
+*.cpu
+*.mem
+coverage.out
+
+# Pacotes compactados
+*.zip
+
+# Logs e ambiente local
+*.log
+.env
+.env.*
+
+# Arquivos temporários, editores e SO
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

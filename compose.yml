@@ -1,0 +1,8 @@
+services:
+  lab:
+    build: .
+    volumes:
+      - .:/lab
+    working_dir: /lab
+    tty: true
+    stdin_open: true
